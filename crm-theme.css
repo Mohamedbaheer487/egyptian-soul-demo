@@ -1,0 +1,2 @@
+:root{--bg:#f4f1ea;--side:#082630;--card:#fff;--card2:#efe9dc;--line:rgba(6,28,36,.1);--tx:#0b2229;--tx2:#2c4a51;--mut:#6b7f80;--acc:#0e7c86;--acc2:#0b6a73;--accTx:#fff;--in:#fbfaf6;--scheme:light}
+.side{color:#e8efe9}.side #nav a{color:#c9d6d3}.side #nav a:hover{background:rgba(255,255,255,.06)}.side #nav a.on{background:rgba(255,255,255,.1);color:#fff}.side .logo{border-color:rgba(255,255,255,.12)}.side .logo small{color:#e9c98f}.side-f>*{color:#c9d6d3;border-color:rgba(255,255,255,.14)}.side #nav a b{background:#e9c98f;color:#082630}
